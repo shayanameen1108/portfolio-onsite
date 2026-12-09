@@ -5,6 +5,7 @@
   "sideEffects": false,
   "scripts": {
     "dev": "vp dev",
+    "ready": "vp check && vp run check:tokens && vp test run && vp run test:smoke",
     "build": "vp build",
     "preview": "vp preview",
     "deploy": "void deploy --platform cloudflare",
